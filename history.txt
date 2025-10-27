@@ -1,0 +1,367 @@
+    1  poweroff
+    2  sudo apt update && sudo apt upgrade
+    3  exit
+    4  sudo apt install bzip2
+    5  1451
+    6  sudo apt install bzip2
+    7  sudo apt install gcc make perl
+    8  exit
+    9  poweroff
+   10  lsmod | greo vboxguestr
+   11  lsmod | grep vboxguest
+   12  sudo visudo
+   13  poweroff
+   14  sudo visudo
+   15  sudo apt install neofetch
+   16  exit
+   17  apropos network
+   18  apropos man
+   19  sudo ip h
+   20  apropos ip -h
+   21  apropos network devices | grep ip
+   22  id
+   23  cat /etc/passwd
+   24  sudo useradd uno
+   25  id uno
+   26  sudo adduser dos
+   27  cat /etc/passwd | grep dos
+   28  sudo groupadd prueba
+   29  cat /etc/group
+   30  cat /etc/group | grep prueba
+   31  sudo usermod -aG prueba uno
+   32  sudo usermod -aG prueba dos
+   33  cat /etc/group | grep prueba
+   34  sudo password dos
+   35  sudo passwd dos
+   36  userdel dos
+   37  sudo userdel dos
+   38  id dos
+   39  id uno
+   40  sudo userdel uno
+   41  sudo groupdel prueba
+   42  cat /etc/group | grep prueba
+   43  pwd
+   44  ls
+   45  ls -a
+   46  ls -h
+   47  sudo mkdir temporalt1
+   48  ls
+   49  cd temporalt1/
+   50  pwd
+   51  cd..
+   52  cd ..
+   53  pwd
+   54  tree
+   55  sudo apt install tree
+   56  tree
+   57  rm temporalt1/
+   58  sudo rm temporalt1/
+   59  rm temporalt1/
+   60  cd temporalt1/
+   61  touch prueba
+   62  sudo touch prueba
+   63  ls
+   64  touch pruebados
+   65  sudo touch pruebados
+   66  tree
+   67  cd ..
+   68  cd temporalt1/
+   69  ps > pruebados
+   70  sudo ps > pruebados
+   71  cd ..
+   72  ls -l
+   73  sudo touch archivo.txt
+   74  ls -l
+   75  chmod u+rwx archivo.txt 
+   76  chmod u+x archivo.txt 
+   77  sudo delete archivo.txt 
+   78  sudo remove archivo.txt 
+   79  sudo chmod g+rwx archivo.txt 
+   80  ls -l
+   81  sudo chmod u-r archivo.txt 
+   82  ls -l
+   83  poweroff
+   84  sudo visudo
+   85  poweroff
+   86  sudo apt install git
+   87  ssh-keygen
+   88  cat ~/.ssh/id_ed25519.pub
+   89  cd
+   90  mkdir repogit
+   91  cd repogit
+   92  cd TP_AySO
+   93  ls -l
+   94  pwd
+   95  cat/etc/os-release
+   96  git clone [200~git@github.com:agustinolivieri99-cyber/TP_AySO.git~
+   97  [200~cat ~/.ssh/id_ed25519.pub~
+   98  git clone git@github.com:agustinolivieri99-cyber/TP_AySO.git
+   99  cat /etc/os-release
+  100  man grep
+  101  grep HOME_URL /etc/os-release
+  102  grep home_url /etc/os-release
+  103  whoami
+  104  echo “Usuario=$(whoami)” > datos_usuario.txt
+  105  ls
+  106  rm datos_usuario.txt
+  107  ls
+  108  cd TP_AySO
+  109  echo “Usuario=$(whoami)” > datos_usuario.txt
+  110  ls
+  111  echo -e "Alumno: Agustin Olivieri\nDivisión: 315 Turno: Noche" > README.md
+  112  ls
+  113  git add.
+  114  git add .
+  115  git config --global user.name "agustinolivieri"
+  116  git congig --global user.email "agustin.olivieri99@gmail.com"
+  117  git config --global user.email "agustin.olivieri99@gmail.com"
+  118  git commit -m "ADD: agregado 1er ejercicio sobre datos_usuarios.txt"
+  119  ls
+  120  git status
+  121  git push
+  122  grep "model name" /proc/cpuinfo | head -n1 >> datos_usuarios.txt
+  123  cat datos_usuario.txt
+  124  git add datos_usuario.txt
+  125  git commit -m "feat: añadiendo información de CPU"
+  126  git add
+  127  ls
+  128  git add datos_usuarios.txt
+  129  git commit -m "feat: añadiendo informacion de CPU"
+  130  git push origin main
+  131  rm README.md
+  132  echo "Alumno: Agustin Olivieri" > README.md
+  133  echo "Division: 315 Turno: noche" >> README.md
+  134  git add README.md datos_usuarios.txt
+  135  git commit -m "ADD: Añadiendo Readme y datos de usuario"
+  136  git push
+  137  history -a
+  138  cp ~/.bash_history ./historial_comandos_agustin.txt
+  139  git add historial_comandos_agustin.txt
+  140  git commit -m "feat: historial de comandos de Agustin"
+  141  git push
+  142  ls
+  143  rm datos_usuario.txt
+  144  ls
+  145  git push
+  146  exit
+  147  cd TP_AySO
+  148  cd ~/repogit/TP_AySO
+  149  git rm historial_comando.txt
+  150  ls
+  151  ls git
+  152  git rm datos_usuario.txt
+  153  git ls
+  154  git rm datos_usuario.txt
+  155  git status
+  156  git commit -m "chore: limpieza del repo (elimino archivo incorrecto)"
+  157  git push origin main
+  158  history -a
+  159  cp ~/.bash_history ./historial_comandos_agustin.txt
+  160  git add historial_comandos_agustin.txt
+  161  git commit -m "chore: actualizo historial de comandos de Agustin"
+  162  git push origin main
+  163  power off
+  164  poweroff
+  165  ls -l
+  166  cat /etc/group
+  167  cag /etc/group | grep rdma
+  168  cat /etc /group | grep rdma
+  169  ls
+  170  cd Música/
+  171  cd
+  172  ls
+  173  mkdir -p prueba/{mama.papa}/hijo{1..3}
+  174  cd prueba
+  175  cd /mama
+  176  cd prueba /mama
+  177  ls
+  178  mkdir -prueba/{mama}/gato.perro{1..3}
+  179  mkdir -p prueba/{mama}/gato.perro{1..3}
+  180  cd mama
+  181  ls
+  182  tree
+  183  cd
+  184  lsblk
+  185  rm -rf ~/prueba
+  186  ls
+  187  ls -l
+  188  nano ejemplo.sh
+  189  ls
+  190  sudo groupadd rrhh
+  191  sudo visudo
+  192  1451
+  193  sudo visudo
+  194  whoami
+  195  ls
+  196  pwc
+  197  pwd
+  198  apropos user
+  199  apropos users
+  200  apropos usuario
+  201  apropos usuarios 
+  202  apropos ls
+  203  apropos group
+  204  clear
+  205  cat /etc/psswrd
+  206  cat /etc/passwd
+  207  getent passwd | grep /home
+  208  ls /home
+  209  clear
+  210  getent passwd | grep /home
+  211  id ana
+  212  id pedro
+  213  sudo userdel -r ana
+  214  sudo userdel -r jose
+  215  getent passwd | grep /home
+  216  sudo userdel -r pedro
+  217  getent passwd | grep /home
+  218  sudo userdel -r maria
+  219  getent passwd | grep /home
+  220  ls /home
+  221  ls /dos
+  222  sudo useradd -m -g rrhh maria
+  223  sudo useradd -m -g rrhh sandra
+  224  usdo useradd -m -g dev matias
+  225  getent group
+  226  sudo useradd -m -g dev matias
+  227  getent group | grep /home
+  228  getent group
+  229  clear
+  230  getent passwd | grep /home
+  231  nano set_password.sh
+  232  bash ste_password.sh
+  233  bash set_password.sh
+  234  nano set_password.sh
+  235  bash set_password.sh
+  236  sudo passwd maria
+  237  sudo passwd sandra
+  238  sudo passwd matias
+  239  sudo passwd -e maria
+  240  sudo passwd -e sandra
+  241  sudo passwd -e matias
+  242  id maria
+  243  id matias
+  244  id sandra
+  245  getent group | grep rrhh
+  246  getent group | grep dev
+  247  sudo userdel -r maria
+  248  sudo userdel -r matias
+  249  sudo userdel -r sandra
+  250  getent passwd | grep /home
+  251  sudo groupdel rrhh
+  252  sudo groupdel dev
+  253  getent group
+  254  getent group | tail
+  255  getent passwd | grep /home
+  256  ls
+  257  ls -l set_password.sh
+  258  rm set_password.sh
+  259  ls
+  260  cd temporalt1
+  261  ls
+  262  rm prueba
+  263  cd
+  264  pwd
+  265  ls
+  266  rm archivo.txt
+  267  ls
+  268  touch test.txt
+  269  localetl list key-maps
+  270  localetl list-keymaps
+  271  localectl list-keymaps
+  272  sudo localectl set-keymap us
+  273  echo "Hola mundo" > test.txt
+  274  echo "Prueba 1" >> test.txt
+  275  ls
+  276  mv test.txt /Documentos
+  277  mv test.txt Documentos/
+  278  ls
+  279  cd /Documentos
+  280  pwd Documentos
+  281  cd Documentos
+  282  ls
+  283  cat test.txt
+  284  echo "Borron" > test.txt
+  285  cat test.txt
+  286  echo "Agregamos adicional" >> test.txt 
+  287  cat test.txt
+  288  ms test.txt Escritorio/
+  289  mv test.txt Escritorio/
+  290  mv test.txt Imagenes/
+  291  ls
+  292  rm test.txt
+  293  cdw
+  294  pwd
+  295  cd
+  296  ls
+  297  ls Documentos
+  298  poweroff
+  299  sudo groupadd alumnos
+  300  sudo useradd -m -g alumnos ana
+  301  sudo useradd -m -g alumnos beto
+  302  sudo useradd -m -g alumnos carlos
+  303  echo "ana:12345678" | sudo chpasswd
+  304  echo "ana:14725836" | sudo chpasswd
+  305  echo "ana:nuevaclave" | sudo chpasswd
+  306  echo "beto:nuevaclave" | sudo chpasswd
+  307  cat /etc/group | grep alumnos
+  308  id ana
+  309  id beto
+  310  id carlos
+  311  mkdir -p trabajos/parciales/respuestas vida/dream{1,2,3}
+  312  tree trabajos
+  313  tree parciales
+  314  mkdir -p trabajos/parciales/respuestas,vida/dream{1,2,3}
+  315  tree parciales
+  316  rm -trabajos
+  317  rm -r trabajos
+  318  ls
+  319  mkdir -p trabajos/parcial/respuestas vida/dream{1,2,3}
+  320  rm -r trabajos
+  321  ls
+  322  mkdir -p trabajos/parcial/respuestas
+  323  mkdir -p trabajos/vida/dream{1,2,3}
+  324  tree trabajos
+  325  echo "yo $(whoami) lo voy a lograr" > trabajos/vida/dream1/info.txt
+  326  date >> trabajos/vida/dream1/info.txt
+  327  ps -e | grep bash > trabajos/parcial/respuestas/procesos.txt
+  328  cat trabajos/parcial/respuestas
+  329  cat trabajos/parcial/respuestas/procesos.txt
+  330  touch trabajos/parciales/secreto.txt
+  331  echo trabajos/parciales/secreto.txt
+  332  ls
+  333  cd trabajos
+  334  ls
+  335  cd parcial
+  336  ls
+  337  echo secreto.txt
+  338  ls
+  339  touch trabajos/parcial/secreto.txt
+  340  echo > trabajos/parcial/secretos.txt
+  341  cd
+  342  ls
+  343  echo > trabajos/parcial/secretos.txt
+  344  cd trabajos
+  345  cd parcial
+  346  ls
+  347  dc
+  348  apt install lvm
+  349  sudo apt install lvm
+  350  sudo fdisk -l
+  351  sudo fdisk /dev/sdc
+  352  sudo fdisk -l /dev/sdc
+  353  sudo mkfs.ext4 /dev/sdc1
+  354  sudo mkfs.ext4 /dev/sdc2
+  355  sudo mkfs.ext4 /dev/sdc3
+  356  sudo mkfs.ext4 /dev/sdc5
+  357  sudo mkfs.ext4 /dev/sdc6
+  358  sudo mkfs.ext4 /dev/sdc7
+  359  sudo mkdir -p /mnt/p{1,2,3,4,5,6}
+  360  sudo mount /dev/sdc1 /mnt/p1
+  361  sudo mount /dev/sdc2 /mnt/p2
+  362  sudo mount /dev/sdc3 /mnt/p3
+  363  sudo mount /dev/sdc5 /mnt/p4
+  364  sudo mount /dev/sdc6 /mnt/p5
+  365  sudo mount /dev/sdc7 /mnt/p6
+  366  df -h | grep sdc
+  367  history > history.txt
